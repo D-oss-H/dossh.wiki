@@ -40,6 +40,8 @@ pull
 
 Local(본인 노트북 ,PC) 에 기록된 commit 들과 Github 에 먼저 push 하여 저장된 commit 들의 commit ID 가 일치하지 않아 충돌이 생긴 상태이다.
 
+![그림](https://gm1.ggpht.com/VEk5PsJCHbx-Ww4CgGiKWUe2QHWeOC29O6Pjc0Nlibq5uexRpaDhw1z0l4XXECbbEXW6JnvKGXzcsnSKInK71Hh42HiA_4isMSMg3oO0Uklc6qSYMuO_JmVcThKSZj8dlt-3RHDHPrA9TUETlPgPP9JlRZmGcixdi4DyflCcloQuvdqWQhPXmZxXuCQ7jsR5P3FguDQ2NwIE6Cot6cENPjW1lDEmojgl6z-JGsRhtMYuWYmYdY84inIfHQJc2D-9NG2wZMqFGYstoCLnvN0YimBOBTbqPscPsxkYXKEFRS2RU0i5m59hZQvSYF_R2yJbt_dgOP--wdinHZSefC9rC2bXWikWEALraMXX3l1_UElPVWg3ezZbHIcf65ujCuc1fohHSPmuwN83GL3LA3DAFG3t4uh1qLOrN43paSSIuPPdEiuapqr_xOX88fbiFwgZCvwAet_-RYR7q_9l14muyurtuWGywaExIa3BgTJkQhNwmUvRiLThCGg9WuQXJtrJsU4I-AJPzVrm7y8WEu-10WG3igouDLsLPt8KM4oZ-nELAA2KzYvelK2Ts8WNh9qTRocbbilMi6U9g9SNa3rld4q3B4nW9qyGFddemYXHXMqAUWU2GVHzQAnA8JTej3DIH2OYnm3ngr_jnAeipQ9HaGnQXtkzmgHKlEG6W569Ct6mszoiQiv7pKvQ-V2DK8DF3XxA-v3hRRzhig=s0-l75-ft-l75-ft)
+
 **해결**
 `--force` 옵션을 이용하여 강제로 push해주면 된다.
 ***
@@ -89,5 +91,15 @@ $ sudo make install
 ***
 
 ## 3)uftrace osseu17 실습 설명 ##
-``
+_실습을 위해 가상머신에 [예제 파일](https://github.com/Taeung/uftrace-osseu17)을 clone한다.(`git clone "https://github.com/Taeung/uftrace-osseu17"`)_
 ### uftrace란? ###
+
+***
+
+## 참여후기 ###
+**김서린** 캠프 첫날에는 Github 개념을 처음으로 접하게 되어 다소 생소하고 어렵게 느껴졌다. 하지만, 개발자님께서 직접 실습해보면서 익히는 것이 가장 좋은 방법이라고 설명해주시면서, 기본적인 add-commit-push과정에 대하여 반복적으로 연습시켜주셨다. 둘째 날, 팀을 구성하여 Git/Github PR로 이름 쓰기 실습을 해보면서, Github의 가장 기본인 add-commit-push의 과정을 정확하게 이해할 수 있게 되었다. rebase와 merge과정 중, 충돌문제 해결에 어려움을 겪기도 했으나 팀원 전원이 직접 다양한 방법을 제시하여 충돌문제를 해결해보면서, Github를 더 깊이 있게 배워보고 싶다는 생각을 하게 되었다. 
+
+**하수경** 개발자님께서 첫날 강연에서 git/git hub에 대해서 간략히 설명해주셨을 때, 코드와 함께 게시글을
+올리는 것으로 밖에 보이지 않았다. 사실 잘 받아들이지 못했던 개념이 직접 가입하여 이것저것 해보고 나니 자연스럽게 받아들일 수 있었다. 첫 실습 날에 간단한 이론 소개 후에 바로 실습 위주로 진행되어 약간의 혼동이 있었지만, 반복하다 보니 맥락이 이해되는 동시에 그다음 스텝도 스스로 시도해볼 수 있어 좋았다. 두 번째 실습 날에 팀을 구성하여 각각의 이름 채우기 실습을 하면서 무작정 따라 하던 실습에서 벗어나 이것저것 찾아보며 팀원들과 해결해나갈 수 있었다. 개인의 역량도 중요하지만, 협업과 다양성이 중요해진 시대의 흐름 변화에 따라 협업을 위한 커뮤니케이션이 중요한 것을 느꼈고, 기회가 된다면 git/git hub를 더 공부해보면 좋겠다는 생각이 들었다.
+
+**송인서** 처음에는 막연하게 리눅스를 접해보고 싶어 신청했다. 개회 및 프로그램 안내에서 갑자기 다른 내용을 준비하셨다는 말씀에 처음엔 당황했지만 결과적으로 더 실용적인 강의가 되었던 것 같다. 인터넷 상에서 불특정 다수가 함께하는 오픈 소스 개발이 어떻게 질서정연하게 관리되는지 궁금하기도 했고, 여름방학에 git 사용법을 익히고 싶어 이것저것 찾아보다가 너무 방대한 자료에 미뤄뒀던 기억이 있기 때문이다. 물론 이틀만에 특강 하나로 git을 능숙하게 사용할 수는 없겠지만 어떻게 공부해야 할지 막막하던 차에 좋은 기초를 쌓을 수 있는 기회가 된 것 같아 유익했다. 익숙하지 않은 내용을 급하게 따라가려니 조금 힘든 느낌은 있었지만 나중에 꼭 도움이 되는 경험이 될 것이라고 생각한다.
