@@ -12,8 +12,8 @@
 
 ***
 
-### 1)Git/Github PR로 이름쓰기 실습 ###
-mkdgit touch README를 만든다. git clone https://github.com/자기이름/dossh.git을 해주고 git add README를 해준다. notepad README로 메모장을 열어 자기이름을 입력하고 저장한다. cat README로 README의 내용을 읽는다. git commit를 해준 다음 git push origin master로 push해준다. 그리고 folk한 페이지에서 new pull-request를 해줌으로써 pull requests를 해준다. merge를 하기 전에 rebase를 쓰는 이유는 commit을 깔끔하게 일렬로 줄을 세워서 정리해주기 위함이다. 즉, branch가 많아 commit들이 충돌하는 문제가 생기는 것을 예방해준다. rebase쓰는 방법은 다음과 같다. folk후 clone했던 프로젝트 경로로 이동하여 upstream을 추가한다. 그다음, fetch를 이용하여 dev 브랜치를 가져온다. git status로 현재 나의 브랜치가 develop인지 확인하고, git rebase로 rebase를 해준다. 수정이 필요한 부분이 있다면, git commit —amend를 이용하여 수정해주고 git rebase —continue로 마무리해주면 된다, rebase를 해준 후 merge를 해주어야하는데 충돌이 발생하여 merge가 활성화되지 않는다. 이 때 각 pull request해주었던 파일에 들어가서 내용을 수정해준다. 
+## 1)Git/Github PR로 이름쓰기 실습 ##
+`mkdgit touch README`로 새 파일을 만든다. `git clone "https://github.com/<계정명>/dossh.git"`을 해주고 `git add README`를 해준다. `notepad README`로 메모장을 열어 자기이름을 입력하고 저장한다. `cat README로 README`의 내용을 읽는다. `git commit`를 해준 다음 `git push origin master로 push`해준다. 그리고 folk한 페이지에서 `new pull-request`를 해줌으로써 `pull requests`를 해준다. merge를 하기 전에 rebase를 쓰는 이유는 commit을 깔끔하게 일렬로 줄을 세워서 정리해주기 위함이다. 즉, branch가 많아 commit들이 충돌하는 문제가 생기는 것을 예방해준다. rebase쓰는 방법은 다음과 같다. folk후 clone했던 프로젝트 경로로 이동하여 upstream을 추가(`git remote add upstream "<project url>"`)한다. 그다음, fetch를 이용하여 dev 브랜치를 가져온다. git status로 현재 나의 브랜치가 develop인지 확인하고, git rebase로 rebase를 해준다. 수정이 필요한 부분이 있다면, `git commit —amend`를 이용하여 수정해주고 `git rebase —continue`로 마무리해주면 된다, rebase를 해준 후 merge를 해주어야하는데 충돌이 발생하여 merge가 활성화되지 않는다. 이 때 각 pull request해주었던 파일에 들어가서 내용을 수정해준다. 
 
 (1)
 ```bash
@@ -34,32 +34,32 @@ pull
 ```
 (1), (2)의 내용에 해당하는 부분을 삭제하여 충돌되는 부분이 없도록 파일을 수정해준다. 충돌 부분이 사라지면 merge 버튼이 활성화되고 그대로 merge해주어 하나의 파일로 만들어준다.
 
-**Push/Pull-Request/Rebase**
+### Push/Pull-Request/Rebase ###
 
-![](https://mail.duksung.ac.kr/mail/view/embed/image.do?mail_key=5bb733833fe62e4278b31697&depth=0&mindex=-1&aindex=0)
 
-Local( 본인 노트북 ,PC) 에 기록된 commit 들과 Github 에 먼저 push 하여 저장된 commit 들의 commit ID 가 일치하지 않아 충돌이 생긴 상태이다.
+
+Local(본인 노트북 ,PC) 에 기록된 commit 들과 Github 에 먼저 push 하여 저장된 commit 들의 commit ID 가 일치하지 않아 충돌이 생긴 상태이다.
 
 **해결**
---force를 이용하여 강제로 push해주면 된다.
+`--force` 옵션을 이용하여 강제로 push해주면 된다.
 ***
 
-### 2)uftrace 프로젝트 소개 ###
-**uftrace란?**
+## 2)uftrace 프로젝트 소개 ##
+### uftrace란? ###
 
 uftrace는 c/c++로 작성된 프로그램의 실행을 추적하고 분석하는 도구이다. 
 printf의 장점에서 +⍺되는 개념이라 생각하면 된다. library와 kernal 함수를 같이 추적 가능하다는 점이다. git을 사용한다면, review와 discussion이 진행되면서도 오픈소스에 걸맞은 구조가 된다는 점이라는 강점이 생긴다. uftrace만의 장점이 많은데, 트레이싱하는 것이 언제 얼마나 어떤 함수가 래핑되어 도는지 알 수 있다. 각 함수를 추적하고 시간 간격을 표시한다. 이 점은 모르는 소스를 사용할 때에 문제점을 추적할 때, 비효율적인 부분, 즉 비효율적인 함수를 찾아 최적화를 쉽게 할 수 있다.
 더 나아가, 캐시 미스가 나면 활용도가 떨어지게 되는데, 자세한 실행 흐름을 보여주며, 실행 환경과 관련된 다양한 정보를 보여준다.
 
 
-**virtualbox+ubuntu server 세팅법**
+### virtualbox+ubuntu server 세팅법 ###
 
 수업시간에 권장한 것을 기반으로 하면, 
 -Oracle VM VirtualBox를 설치한 후 새로 만들기
 -이름 : linux, 버전 : Ubuntu (64-bit)→메모리 크기 4096MB→(기본값으로 설정)→파일 위치 및 크기 20.00GB로 설정 후, 옵션 설정에서 저장소를 설치되어 있는 ‘ubuntu- 18.04.1-live-server-amd64’로 변경한다.
 
 
-**uftrace 설치방법**
+### uftrace 설치방법 ###
 
 virtualbox가 세팅이 완료된 후, 아래의 명령어로 uftrace를 설치할 수 있다.
 ```console
@@ -70,7 +70,7 @@ $ sudo make install
 ```
 
 
-**uftrace 사용법**
+### uftrace 사용법 ###
 
 강의 때 다룬 몇 가지 함수를 간략히 적어보자면
 
@@ -84,4 +84,10 @@ $ sudo make install
 
 · **graph** 추적 데이터에서 함수 호출 그래프를 보여준다.
 
-· 이것 외에도, uftrace에서 데이터를 생성하여, 크롬에 “chrome://tracing”열어 Chrome tracing tool을 사용하여 소스코드를 지각적으로 이해하기에 좋다.
+· 이것 외에도, uftrace에서 데이터를 생성하고, Chrome tracing tool(chrome://tracing)을 사용하면 소스코드를 시각적으로 이해하기에 좋다.
+
+***
+
+## 3)uftrace osseu17 실습 설명 ##
+``
+### uftrace란? ###
