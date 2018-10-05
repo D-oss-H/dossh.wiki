@@ -34,7 +34,7 @@ pull
 ```
 (1), (2)의 내용에 해당하는 부분을 삭제하여 충돌되는 부분이 없도록 파일을 수정해준다. 충돌 부분이 사라지면 merge 버튼이 활성화되고 그대로 merge해주어 하나의 파일로 만들어준다.
 
-### Push/Pull-Request/Rebase ###
+### troubleshooting1) Push/Pull-Request/Rebase 충돌 문제 ###
 
 
 
@@ -45,6 +45,14 @@ Local(본인 노트북 ,PC) 에 기록된 commit 들과 Github 에 먼저 push �
 
 **해결**
 `--force` 옵션을 이용하여 강제로 push해주면 된다.
+
+### troubleshooting2) 계정 정보 삭제 ###
+계정 변경을 위해 `git config --global --unset credential.helper`, `git config --system --unset credential.helper`를 실행했으나 권한 없음으로 인해 오류가 난다.
+
+![2](https://user-images.githubusercontent.com/41552919/46532534-30affb80-c8dc-11e8-8834-5e0fde46c3f9.PNG)
+
+**해결**
+git-bash를 관리자 모드로 실행한 후 `git config --system --unset credential.helper`를 실행하면 정상적으로 실행된다.
 ***
 
 ## 2)uftrace 프로젝트 소개 ##
