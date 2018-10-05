@@ -12,8 +12,8 @@
 
 ***
 
-## 1)Git/Github PR로 이름쓰기 실습 ##
-`mkdgit touch README`로 새 파일을 만든다. `git clone "https://github.com/<계정명>/dossh.git"`을 해주고 `git add README`를 해준다. `notepad README`로 메모장을 열어 자기이름을 입력하고 저장한다. `cat README로 README`의 내용을 읽는다. `git commit`를 해준 다음 `git push origin master로 push`해준다. 그리고 folk한 페이지에서 `new pull-request`를 해줌으로써 `pull requests`를 해준다. merge를 하기 전에 rebase를 쓰는 이유는 commit을 깔끔하게 일렬로 줄을 세워서 정리해주기 위함이다. 즉, branch가 많아 commit들이 충돌하는 문제가 생기는 것을 예방해준다. rebase쓰는 방법은 다음과 같다. folk후 clone했던 프로젝트 경로로 이동하여 upstream을 추가(`git remote add upstream "<project url>"`)한다. 그다음, fetch를 이용하여 dev 브랜치를 가져온다. git status로 현재 나의 브랜치가 develop인지 확인하고, git rebase로 rebase를 해준다. 수정이 필요한 부분이 있다면, `git commit —amend`를 이용하여 수정해주고 `git rebase —continue`로 마무리해주면 된다, rebase를 해준 후 merge를 해주어야하는데 충돌이 발생하여 merge가 활성화되지 않는다. 이 때 각 pull request해주었던 파일에 들어가서 내용을 수정해준다. 
+## 1) Git/Github PR로 README 파일에 팀원 이름쓰기 실습 ##
+`mkdgit touch README`로 새 파일을 만든다. `git clone "https://github.com/<계정명>/dossh.git"`을 해주고 `git add README`를 해준다. `notepad README`로 메모장을 열어 자기이름을 입력하고 저장한다. `cat README로 README`의 내용을 읽는다. `git commit`를 해준 다음 `git push origin master`로 push해준다. 그리고 folk한 페이지에서 `new pull-request`를 해줌으로써 `pull requests`를 해준다. merge를 하기 전에 rebase를 쓰는 이유는 commit을 깔끔하게 일렬로 줄을 세워서 정리해주기 위함이다. 즉, branch가 많아 commit들이 충돌하는 문제가 생기는 것을 예방해준다. rebase쓰는 방법은 다음과 같다. folk후 clone했던 프로젝트 경로로 이동하여 upstream을 추가(`git remote add upstream "<project url>"`)한다. 그다음, fetch를 이용하여 dev 브랜치를 가져온다. git status로 현재 나의 브랜치가 develop인지 확인하고, git rebase로 rebase를 해준다. 수정이 필요한 부분이 있다면, `git commit —amend`를 이용하여 수정해주고 `git rebase —continue`로 마무리해주면 된다, rebase를 해준 후 merge를 해주어야하는데 충돌이 발생하여 merge가 활성화되지 않는다. 이 때 각 pull request해주었던 파일에 들어가서 내용을 수정해준다. 
 
 (1)
 ```bash
@@ -47,7 +47,7 @@ Local(본인 노트북 ,PC) 에 기록된 commit 들과 Github 에 먼저 push �
 `--force` 옵션을 이용하여 강제로 push해주면 된다.
 
 ### troubleshooting2) 계정 정보 삭제 ###
-계정 변경을 위해 `git config --global --unset credential.helper`, `git config --system --unset credential.helper`를 실행했으나 권한 없음으로 인해 오류가 난다.
+계정 변경을 하기 전 계정 정보를 삭제하기 위해 `git config --global --unset credential.helper`, `git config --system --unset credential.helper`를 실행했으나 권한 없음으로 인해 오류가 난다.
 
 ![2](https://user-images.githubusercontent.com/41552919/46532534-30affb80-c8dc-11e8-8834-5e0fde46c3f9.PNG)
 
@@ -55,7 +55,7 @@ Local(본인 노트북 ,PC) 에 기록된 commit 들과 Github 에 먼저 push �
 git-bash를 관리자 모드로 실행한 후 `git config --system --unset credential.helper`를 실행하면 정상적으로 실행된다.
 ***
 
-## 2)uftrace 프로젝트 소개 ##
+## 2) uftrace 프로젝트 소개 ##
 ### uftrace란? ###
 
 uftrace는 c/c++로 작성된 프로그램의 실행을 추적하고 분석하는 도구이다. 
@@ -63,12 +63,18 @@ printf의 장점에서 +⍺되는 개념이라 생각하면 된다. library와 k
 더 나아가, 캐시 미스가 나면 활용도가 떨어지게 되는데, 자세한 실행 흐름을 보여주며, 실행 환경과 관련된 다양한 정보를 보여준다.
 
 
-### virtualbox+ubuntu server 세팅법 ###
+### virtualbox + ubuntu server 세팅법 ###
 
 수업시간에 권장한 것을 기반으로 하면, 
 -Oracle VM VirtualBox를 설치한 후 새로 만들기
--이름 : linux, 버전 : Ubuntu (64-bit)→메모리 크기 4096MB→(기본값으로 설정)→파일 위치 및 크기 20.00GB로 설정 후, 옵션 설정에서 저장소를 설치되어 있는 ‘ubuntu- 18.04.1-live-server-amd64’로 변경한다.
+-이름 : linux, 버전 : Ubuntu (64-bit)→메모리 크기 4096MB→(기본값으로 설정)→파일 위치 및 크기 20.00GB로 설정 후, IDE컨트롤러 옵션에 `ubuntu- 18.04.1-live-server-amd64.iso`를 지정한다.
 
+사용자 이름과 암호를 설정하고 ubuntu설치가 완료되면 로그인 한 후 아래의 커맨드를 입력한다.
+```console
+$ sudo apt-get install build-essential git libelf-dev
+$ sudo apt-get update
+$ sudo apt-get -y upgrade
+```
 
 ### uftrace 설치방법 ###
 
@@ -99,7 +105,7 @@ $ sudo make install
 
 ***
 
-## 3)uftrace osseu17 실습 설명 ##
+## 3) uftrace osseu17 실습 설명 ##
 _실습을 위해 가상머신에 [예제 파일](https://github.com/Taeung/uftrace-osseu17)을 clone한다.(`git clone "https://github.com/Taeung/uftrace-osseu17"`)_
 ### uftrace란? ###
 
