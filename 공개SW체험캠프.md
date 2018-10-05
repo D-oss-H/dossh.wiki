@@ -40,7 +40,8 @@ pull
 
 Local(본인 노트북 ,PC) 에 기록된 commit 들과 Github 에 먼저 push 하여 저장된 commit 들의 commit ID 가 일치하지 않아 충돌이 생긴 상태이다.
 
-![그림](https://gm1.ggpht.com/VEk5PsJCHbx-Ww4CgGiKWUe2QHWeOC29O6Pjc0Nlibq5uexRpaDhw1z0l4XXECbbEXW6JnvKGXzcsnSKInK71Hh42HiA_4isMSMg3oO0Uklc6qSYMuO_JmVcThKSZj8dlt-3RHDHPrA9TUETlPgPP9JlRZmGcixdi4DyflCcloQuvdqWQhPXmZxXuCQ7jsR5P3FguDQ2NwIE6Cot6cENPjW1lDEmojgl6z-JGsRhtMYuWYmYdY84inIfHQJc2D-9NG2wZMqFGYstoCLnvN0YimBOBTbqPscPsxkYXKEFRS2RU0i5m59hZQvSYF_R2yJbt_dgOP--wdinHZSefC9rC2bXWikWEALraMXX3l1_UElPVWg3ezZbHIcf65ujCuc1fohHSPmuwN83GL3LA3DAFG3t4uh1qLOrN43paSSIuPPdEiuapqr_xOX88fbiFwgZCvwAet_-RYR7q_9l14muyurtuWGywaExIa3BgTJkQhNwmUvRiLThCGg9WuQXJtrJsU4I-AJPzVrm7y8WEu-10WG3igouDLsLPt8KM4oZ-nELAA2KzYvelK2Ts8WNh9qTRocbbilMi6U9g9SNa3rld4q3B4nW9qyGFddemYXHXMqAUWU2GVHzQAnA8JTej3DIH2OYnm3ngr_jnAeipQ9HaGnQXtkzmgHKlEG6W569Ct6mszoiQiv7pKvQ-V2DK8DF3XxA-v3hRRzhig=s0-l75-ft-l75-ft)
+![image01](https://user-images.githubusercontent.com/41552919/46532424-b54e4a00-c8db-11e8-887e-5083c2d760e3.png)
+
 
 **해결**
 `--force` 옵션을 이용하여 강제로 push해주면 된다.
