@@ -35,7 +35,13 @@ pull
 (1), (2)의 내용에 해당하는 부분을 삭제하여 충돌되는 부분이 없도록 파일을 수정해준다. 충돌 부분이 사라지면 merge 버튼이 활성화되고 그대로 merge해주어 하나의 파일로 만들어준다.
 
 **Push/Pull-Request/Rebase**
-<내용>
+
+![](https://mail.duksung.ac.kr/mail/view/embed/image.do?mail_key=5bb733833fe62e4278b31697&depth=0&mindex=-1&aindex=0)
+
+Local( 본인 노트북 ,PC) 에 기록된 commit 들과 Github 에 먼저 push 하여 저장된 commit 들의 commit ID 가 일치하지 않아 충돌이 생긴 상태이다.
+
+**해결**
+--force를 이용하여 강제로 push해주면 된다.
 ***
 
 ### 2)uftrace 프로젝트 소개 ###
@@ -49,14 +55,14 @@ printf의 장점에서 +⍺되는 개념이라 생각하면 된다. library와 k
 **virtualbox+ubuntu server 세팅법**
 
 수업시간에 권장한 것을 기반으로 하면, 
--virtualbox를 설치한 후 새로만들기
+-Oracle VM VirtualBox를 설치한 후 새로 만들기
 -이름 : linux, 버전 : Ubuntu (64-bit)→메모리 크기 4096MB→(기본값으로 설정)→파일 위치 및 크기 20.00GB로 설정 후, 옵션 설정에서 저장소를 설치되어 있는 ‘ubuntu- 18.04.1-live-server-amd64’로 변경한다.
 
 
 **uftrace 설치방법**
 
 virtualbox가 세팅이 완료된 후, 아래의 명령어로 uftrace를 설치할 수 있다.
-```bash
+```console
 $ git clone https://github.com/namhyung/uftrace.git
 $ cd uftrace
 $ make
