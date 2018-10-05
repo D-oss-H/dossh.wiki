@@ -16,7 +16,7 @@
 mkdgit touch README를 만든다. git clone https://github.com/자기이름/dossh.git을 해주고 git add README를 해준다. notepad README로 메모장을 열어 자기이름을 입력하고 저장한다. cat README로 README의 내용을 읽는다. git commit를 해준 다음 git push origin master로 push해준다. 그리고 folk한 페이지에서 new pull-request를 해줌으로써 pull requests를 해준다. merge를 하기 전에 rebase를 쓰는 이유는 commit을 깔끔하게 일렬로 줄을 세워서 정리해주기 위함이다. 즉, branch가 많아 commit들이 충돌하는 문제가 생기는 것을 예방해준다. rebase쓰는 방법은 다음과 같다. folk후 clone했던 프로젝트 경로로 이동하여 upstream을 추가한다. 그다음, fetch를 이용하여 dev 브랜치를 가져온다. git status로 현재 나의 브랜치가 develop인지 확인하고, git rebase로 rebase를 해준다. 수정이 필요한 부분이 있다면, git commit —amend를 이용하여 수정해주고 git rebase —continue로 마무리해주면 된다, rebase를 해준 후 merge를 해주어야하는데 충돌이 발생하여 merge가 활성화되지 않는다. 이 때 각 pull request해주었던 파일에 들어가서 내용을 수정해준다. 
 
 (1)
-```
+```bash
 <<<<<<< master
 commit
 =======
@@ -25,7 +25,7 @@ pull
 ```
 
 (2)
-```
+```bash
 <<<<<<< develop
 commit
 =======
@@ -56,11 +56,11 @@ printf의 장점에서 +⍺되는 개념이라 생각하면 된다. library와 k
 **uftrace 설치방법**
 
 virtualbox가 세팅이 완료된 후, 아래의 명령어로 uftrace를 설치할 수 있다.
-```
-· $ git clone https://github.com/namhyung/uftrace.git
-· $ cd uftrace
-· $ make
-· $ sudo make install
+```bash
+$ git clone https://github.com/namhyung/uftrace.git
+$ cd uftrace
+$ make
+$ sudo make install
 ```
 
 
